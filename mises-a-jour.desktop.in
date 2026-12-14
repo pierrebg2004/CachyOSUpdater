@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Mises à jour
+GenericName=Gestionnaire de mises à jour
+Comment=Rechercher et installer les mises à jour et nettoyer le cache
+Exec=python3 @APP@/app.py
+Icon=@APP@/assets/icon.png
+Terminal=false
+Categories=System;PackageManager;
+Keywords=update;mise a jour;mises a jour;pacman;cachyos;aur;cache;
+StartupNotify=true
+StartupWMClass=mises-a-jour

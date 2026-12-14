@@ -1,0 +1,10 @@
+# Mises à jour — mises à jour système sans mot de passe (comme WildOS).
+#
+# Autorise les membres du groupe wheel à lancer pacman et paccache sans
+# authentification, ce qui permet à l'application « Mises à jour » de mettre
+# le système à jour automatiquement, y compris les paquets AUR (paru/yay
+# utilisent sudo pacman en interne).
+#
+# ATTENTION : cela revient à donner un accès root complet aux membres de wheel.
+# Pour désactiver : supprimer ce fichier ou retirer la ligne ci-dessous.
+%wheel ALL=(ALL) NOPASSWD: /usr/bin/pacman, /usr/bin/paccache
